@@ -33,7 +33,7 @@ To run WildGrain locally:
 
 ```bash
 # Clone repo
-git clone https://github.com/yourusername/wildgrain.git
+git clone https://github.com/DiyaK294/WildGrain.git
 
 # Enter project folder
 cd wildgrain
